@@ -317,9 +317,11 @@
   background-color: var(--label-black);
   border-radius: 6px;
   flex: 1;
-  justify-content: center;
+  justify-content: flex-start;
+  align-self: stretch;
   align-items: center;
   width: 100%;
+  height: auto;
   padding: 16px 16px 24px;
 }
 
